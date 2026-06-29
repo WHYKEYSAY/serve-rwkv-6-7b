@@ -1,0 +1,17 @@
+{
+  "name": "rwkv-6-7b",
+  "backend": "llamacpp",
+  "extra_args": [
+    "-ngl",
+    "99",
+    "-fa",
+    "on",
+    "--cache-type-k",
+    "q8_0",
+    "--cache-type-v",
+    "q8_0",
+    "--no-mmap",
+    "--jinja"
+  ],
+  "note": "RWKV-6-7B (pure linear-attention RNN)"
+}
